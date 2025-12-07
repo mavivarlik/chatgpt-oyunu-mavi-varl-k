@@ -1,0 +1,1 @@
+# chatgpt-oyunu-mavi-varl-k
